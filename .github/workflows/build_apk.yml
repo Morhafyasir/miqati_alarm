@@ -35,7 +35,7 @@ jobs:
      
 
       - name: Build Release APK
-        run: flutter build apk --release --android-build-dependency-validation
+        run: flutter build apk --release
 
       - name: Upload app-release.apk artifact
         uses: actions/upload-artifact@v4
