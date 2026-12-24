@@ -1,0 +1,47 @@
+name: miqati_alarm
+description: ميقاتي - تطبيق منبه احترافي يفصل بين المنبهات اليومية المستقلة ومجموعات أيام الأسبوع.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.9.0 <4.0.0'
+  flutter: '>=3.35.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # State Management (Riverpod 3.x - Notifier API)
+  flutter_riverpod: ^3.0.0
+
+  # Local Database (Hive CE - hand-written TypeAdapters, zero codegen friction)
+  hive_ce: ^2.20.1
+  hive_ce_flutter: ^2.6.2
+
+  # Alarm Engine (Android AlarmManager.setAlarmClock + Full-screen intent + Boot restore + iOS audio)
+  alarm: ^5.4.0
+
+  # Timezone handling (DST & midnight rollover accuracy)
+  timezone: ^0.10.0
+  flutter_timezone: ^5.1.1
+
+  # Runtime permissions (Notifications, Exact Alarms, Battery Optimization)
+  permission_handler: ^13.1.1
+
+  # Utilities
+  uuid: ^4.5.1
+  intl: any
+  collection: ^1.19.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/
+    - assets/icon/
